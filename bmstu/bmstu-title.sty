@@ -74,8 +74,10 @@
     {
         \small
         ФАКУЛЬТЕТ \longunderline{<<#1>>} \\
-        \vspace{3.3mm}
-        КАФЕДРА \longunderline{<<#2>>} \\
+        \ifthenelse{\isempty{#2}}{}{%
+            \vspace{3.3mm}
+            КАФЕДРА \longunderline{<<#2>>} \\
+        }
     }
 }
 
