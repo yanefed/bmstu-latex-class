@@ -17,7 +17,7 @@
 
 \NeedsTeXFormat{LaTeX2e}
 
-\ProvidesClass{bmstu}[2024/10/28 v1.0.0 BMSTU class]
+\ProvidesClass{bmstu}[2025/12/08 v2.0.0 BMSTU class]
 
 % Установка базового класса
 \LoadClass[a4paper,oneside,14pt]{extreport}
