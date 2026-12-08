@@ -94,6 +94,7 @@
 % Настройка библиографии
 \RequirePackage[
     style=gost-numeric,
+    movenames=false,
     language=auto,
     autolang=other,
     sorting=none,
