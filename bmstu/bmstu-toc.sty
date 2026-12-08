@@ -15,9 +15,18 @@
 %
 % This work consists of all files listed in manifest.txt.
 
+% chapter leaders and no word hyphenation in the contents.
+\RequirePackage{etoolbox}
+\patchcmd{\l@chapter}{\hfil}{\leaders\hbox{\normalfont .\kern0.5em}\hfill}{}
+    {\PackageError{bmstu-toc}{Cannot add chapter TOC leaders}{Check the document class}}
+
 % Создание содержания
 \newcommand{\maketableofcontents}
 {
+	\begingroup
+	\hyphenpenalty=10000
+	\exhyphenpenalty=10000
 	\renewcommand\contentsname{СОДЕРЖАНИЕ}
 	\tableofcontents
+	\endgroup
 }
