@@ -201,6 +201,15 @@
     \setcounter{page}{2}
 }
 
+% Поле оценки, рекомендованной руководителем НИР
+\newcommand{\titlepagerecommendedgrade}
+{
+    {
+        \small \itshape
+        \makebox[\textwidth][l]{Рекомендованная руководителем НИР оценка:~\uline{\hspace{40mm}}}
+    }
+}
+
 % Создание титульной страницы отчета по НИР
 \newcommand{\makeresearchtitle}[6]
 {
@@ -216,7 +225,10 @@
     \vfill
 
     \titlepageauthors{#4}{Руководитель НИР}{#5}{#6}{}
-    \vspace{14mm}
+    \vspace{15mm}
+
+    \titlepagerecommendedgrade
+    \vspace{25mm}
 
     {\the\year} г.
     \end{titlepage}
